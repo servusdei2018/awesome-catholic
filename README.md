@@ -143,6 +143,8 @@ A curated list of awesome Catholic projects, libraries and software.
 - [Fundamentals of Catholic Dogma by Ludwig Ott](https://github.com/christopherlam888/ott-fundamentals) - Website for the Fundamentals of Catholic Dogma by Ludwig Ott.
 - [Meditations of St. Thomas Aquinas](https://github.com/christopherlam888/st-thomas-meditations) - Website for the Meditations of St. Thomas Aquinas, O.P. for Every Day, adapted from the Latin of Father Mezard, O.P. by Father E. C. McEniry, O.P.
 - [iBreviary Web Frontend](https://github.com/christopherlam888/ibreviary-frontend) - Unofficial web frontend for the iBreviary app.
+- [Cantemos](https://cantemos.ar) - Spanish-language Catholic songbook with over 9,000 songs, lyrics and chords, key transposition and presentation mode.
+- [Creemos!](https://creemos.com.ar) - Spanish-language Catholic web app for young people with a songbook of over 9,000 songs with chords, the daily Gospel and saint of the day, and choir song lists.
 
 ## Related-Awesome-Lists
 
