@@ -122,6 +122,7 @@ Une liste organisée de superbes projets, bibliothèques et logiciels catholique
 - [US Diocese Mapper](https://github.com/kburchfiel/us_diocese_mapper/) - Créer des cartes interactives et statiques des diocèses, provinces et cathédrales catholiques de rite latin aux États-Unis.
 - [Code of Canon Law](https://github.com/shineministry/codeofcanonlaw) - Le Code de droit canonique, avec possibilité de recherche.
 - [Catechism](https://github.com/nossbigg/catechism) - Le Catéchisme de l'Église catholique, modernisé ⭐️⛪️.
+- [catechismecatholique](https://github.com/janvier-s/catechismecatholique) - Le Catéchisme de l'Église catholique en français : 2 865 paragraphes avec renvois et concordance biblique. Démo sur https://catechismecatholique.fr.
 - [TradCatholicQuotes](https://github.com/nonnobisdomine62/tradcathquotes) -  Recueil de citations catholiques traditionnelles sur le petit nombre de sauvés, le chapelet et l'utilisation du latin.
 - [auxilium-christianorum](https://github.com/nonnobisdomine62/auxilium-christianorum-frontend) - Interface non officielle pour les prières quotidiennes d'Auxilium Christianorum pour les laïcs.
 - [catholic-bible-cheatsheet](https://github.com/nonnobisdomine62/catholic-bible-cheatsheet) - Référence numérique pour la Bible catholique Cheatsheet du Dr Taylor Marshall avec des versets bibliques.
