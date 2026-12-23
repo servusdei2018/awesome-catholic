@@ -62,6 +62,7 @@ Una lista curada de increíbles proyectos católicos, bibliotecas y software.
 
 - [AquinasOperaOmnia](https://github.com/Geremia/AquinasOperaOmnia) - Las obras completas de Santo Tomás de Aquino.
 - [bible-data](https://github.com/christianpure/bible-data) - Datos abiertos con 378 santos y sus fiestas occidentales y ortodoxas, fechas de Pascua de 1900 a 2099 y lugares bíblicos en 11 idiomas, en CSV y JSON.
+- [Bibliotheca Catholica open data](https://bibliothecacatholica.com/data/) - CC0 JSON y CSV con un índice de autores, obras y ediciones católicos, y enlaces a textos gratuitos.
 - [romanus](https://github.com/borderstech/romanus) - Todo el Catecismo Romano del Concilio de Trento.
 - [vulgata](https://github.com/borderstech/vulgata) - La Santa Biblia con los textos en inglés de Douay-Rheims y en latín de Clementina Vulgata.
 - [catechism-ccc-json](https://github.com/nossbigg/catechism-ccc-json) - El Catecismo de la Iglesia Católica en JSON.
@@ -123,6 +124,7 @@ Una lista curada de increíbles proyectos católicos, bibliotecas y software.
 - [US Diocese Mapper](https://github.com/kburchfiel/us_diocese_mapper/) - Crear mapas interactivos y estáticos de las diócesis, provincias y catedrales católicas de rito latino en los Estados Unidos.
 - [Code of Canon Law](https://github.com/shineministry/codeofcanonlaw) - Derecho canónico, con capacidad de búsqueda.
 - [Catechism](https://github.com/nossbigg/catechism) - El Catecismo de la Iglesia Católica, modernizado ⭐️⛪️.
+- [catechismecatholique](https://github.com/janvier-s/catechismecatholique) - El Catecismo de la Iglesia Católica en francés: 2.865 párrafos con referencias cruzadas y concordancia bíblica. Demostración en https://catechismecatholique.fr.
 - [TradCatholicQuotes](https://github.com/nonnobisdomine62/tradcathquotes) -  Colección de citas católicas tradicionales sobre los pocos salvados, el rosario y el uso del latín.
 - [auxilium-christianorum](https://github.com/nonnobisdomine62/auxilium-christianorum-frontend) - Interfaz no oficial para las oraciones diarias de Auxilium Christianorum para los laicos.
 - [catholic-bible-cheatsheet](https://github.com/nonnobisdomine62/catholic-bible-cheatsheet) - Referencia digital para la Biblia católica: Hoja de referencia del Dr. Taylor Marshall con versículos bíblicos.
@@ -145,6 +147,8 @@ Una lista curada de increíbles proyectos católicos, bibliotecas y software.
 - [Fundamentals of Catholic Dogma by Ludwig Ott](https://github.com/christopherlam888/ott-fundamentals) - Sitio web de los Fundamentos del Dogma Católico de Ludwig Ott.
 - [Meditations of St. Thomas Aquinas](https://github.com/christopherlam888/st-thomas-meditations) - Sitio web de las Meditaciones de Santo Tomás de Aquino, O.P. para cada día, adaptadas del latín del Padre Mezard, O.P. por el Padre E. C. McEniry, O.P.
 - [iBreviary Web Frontend](https://github.com/christopherlam888/ibreviary-frontend) - Interfaz web no oficial para la aplicación iBreviary.
+- [Cantemos](https://cantemos.ar) - Cancionero católico en español con más de 9.000 canciones, letras y acordes, transposición de tono y modo de presentación.
+- [Creemos!](https://creemos.com.ar) - Aplicación web católica en español para jóvenes con un cancionero de más de 9.000 canciones con acordes, el Evangelio del día y el santo del día, y listas de canciones para coros.
 
 ## Listas-Relacionadas
 

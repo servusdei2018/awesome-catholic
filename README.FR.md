@@ -62,6 +62,7 @@ Une liste organisée de superbes projets, bibliothèques et logiciels catholique
 
 - [AquinasOperaOmnia](https://github.com/Geremia/AquinasOperaOmnia) - Les oeuvres complètes de Saint Thomas d'Aquin.
 - [bible-data](https://github.com/christianpure/bible-data) - Données ouvertes avec 378 saints et leurs fêtes occidentales et orthodoxes, les dates de Pâques de 1900 à 2099 et les lieux bibliques en 11 langues, au format CSV et JSON.
+- [Bibliotheca Catholica open data](https://bibliothecacatholica.com/data/) - Index JSON et CSV (CC0) des auteurs, œuvres et éditions catholiques, avec des liens vers des textes gratuits.
 - [romanus](https://github.com/borderstech/romanus) - Tout le catéchisme romain du concile de Trente.
 - [vulgata](https://github.com/borderstech/vulgata) - La Sainte Bible avec les textes anglais Douay-Reims et Clementina Vulgata latine.
 - [catechism-ccc-json](https://github.com/nossbigg/catechism-ccc-json) - Le Catéchisme de l'Église catholique en JSON.
@@ -144,6 +145,8 @@ Une liste organisée de superbes projets, bibliothèques et logiciels catholique
 - [Fundamentals of Catholic Dogma by Ludwig Ott](https://github.com/christopherlam888/ott-fundamentals) - Site web des Fondements du dogme catholique de Ludwig Ott.
 - [Meditations of St. Thomas Aquinas](https://github.com/christopherlam888/st-thomas-meditations) - Site web des Méditations de saint Thomas d'Aquin, O.P. pour chaque jour, adaptées du latin du Père Mezard, O.P. par le Père E. C. McEniry, O.P.
 - [iBreviary Web Frontend](https://github.com/christopherlam888/ibreviary-frontend) - Interface web non officielle pour l'application iBreviary.
+- [Cantemos](https://cantemos.ar) - Recueil de chants catholiques en espagnol avec plus de 9 000 chants, paroles et accords, transposition de tonalité et mode présentation.
+- [Creemos!](https://creemos.com.ar) - Application web catholique en espagnol pour les jeunes, avec un recueil de plus de 9 000 chants avec accords, l'Évangile du jour et le saint du jour, et des listes de chants pour les chorales.
 
 ## Listes-Associées
 

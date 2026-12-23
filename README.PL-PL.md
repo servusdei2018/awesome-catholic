@@ -62,6 +62,7 @@ Wyselekcjonowana lista niesamowitych katolickich projektów, bibliotek i oprogra
 
 - [AquinasOperaOmnia](https://github.com/Geremia/AquinasOperaOmnia) - Pełne dzieła św. Tomasza z Akwinu.
 - [bible-data](https://github.com/christianpure/bible-data) - Otwarte dane z 378 świętymi i ich zachodnimi i wschodnimi świętami, datami Wielkanocy od 1900 do 2099 oraz miejscami biblijnymi w 11 językach, w formacie CSV i JSON.
+- [Bibliotheca Catholica open data](https://bibliothecacatholica.com/data/) - Indeks w formatach JSON i CSV (CC0) katolickich autorów, dzieł i wydań wraz z odnośnikami do darmowych tekstów.
 - [romanus](https://github.com/borderstech/romanus) - Cały Katechizm Rzymski Soboru Trydenckiego.
 - [vulgata](https://github.com/borderstech/vulgata) - Biblia Święta z tekstami w języku angielskim Douay-Rheims i tekstami łacińskimi Clementina Vulgata.
 - [catechism-ccc-json](https://github.com/nossbigg/catechism-ccc-json) - Katechizm Kościoła Katolickiego w JSON.
@@ -122,6 +123,7 @@ Wyselekcjonowana lista niesamowitych katolickich projektów, bibliotek i oprogra
 - [US Diocese Mapper](https://github.com/kburchfiel/us_diocese_mapper/) - Tworzenie interaktywnych i statycznych map diecezji, prowincji i katedr katolickich obrządku łacińskiego w Stanach Zjednoczonych.
 - [Code of Canon Law](https://github.com/shineministry/codeofcanonlaw) - Kodeks Prawa Kanonicznego z możliwością wyszukiwania.
 - [Catechism](https://github.com/nossbigg/catechism) - Katechizm Kościoła Katolickiego, zmodernizowany ⭐️⛪️.
+- [catechismecatholique](https://github.com/janvier-s/catechismecatholique) - Katechizm Kościoła Katolickiego w języku francuskim: 2865 paragrafów z odsyłaczami i konkordancją biblijną. Demo: https://catechismecatholique.fr.
 - [TradCatholicQuotes](https://github.com/nonnobisdomine62/tradcathquotes) -  Zbiór tradycyjnych cytatów katolickich na temat małej liczby zbawionych, różańca i używania łaciny.
 - [auxilium-christianorum](https://github.com/nonnobisdomine62/auxilium-christianorum-frontend) - Nieoficjalna strona internetowa codziennych modlitw Auxilium Christianorum dla świeckich.
 - [catholic-bible-cheatsheet](https://github.com/nonnobisdomine62/catholic-bible-cheatsheet) - Cyfrowe odniesienie do katolickiej Biblii ściągawka dr Taylora Marshalla z wersetami biblijnymi.
@@ -134,7 +136,7 @@ Wyselekcjonowana lista niesamowitych katolickich projektów, bibliotek i oprogra
 - [Bible Daily (bibdle)](https://bibdle.com/) - Codzienna gra biblijna. Podobna do Wordle, ale o tematyce biblijnej.
 - [Eucharistic Miracles List](https://www.miracolieucaristici.org/en/Liste/list.html) - Strona internetowa kościoła św. Karola katalogująca cuda eucharystyczne na świecie.
 - [Apparitions of Our Lady](https://www.carloacutis.com/en/avm/home) - Strona internetowa kościoła św. Karola poświęcona objawieniom maryjnym uznanym przez Kościół katolicki.
-- [biblos.app](https://github.com/dssjon/biblos) - Semantic Bible Search and Multi-Layered Analysis. Demo at https://www.biblos.app.
+- [biblos.app](https://github.com/dssjon/biblos) - Semantyczne wyszukiwanie w Biblii i wielowarstwowa analiza. Demo: https://www.biblos.app.
 - [Confessate](https://confessate.pt) - Zasób pomagający wiernym przygotować się do sakramentu spowiedzi i znaleźć miejsce jego sprawowania.
 - [Documentos Católicos Fundamentais](https://documentos-catolicos-fundamentais.pt) - Zbiór podstawowych dokumentów katolickich (w języku portugalskim).
 - [HorariosMissas](https://horariosmissas.pt) - Darmowy, wolny od reklam katalog godzin Mszy Świętych w parafiach w Portugalii i na jej wyspach.
@@ -143,6 +145,8 @@ Wyselekcjonowana lista niesamowitych katolickich projektów, bibliotek i oprogra
 - [Fundamentals of Catholic Dogma by Ludwig Ott](https://github.com/christopherlam888/ott-fundamentals) - Strona internetowa poświęcona Fundamentom dogmatyki katolickiej Ludwiga Otta.
 - [Meditations of St. Thomas Aquinas](https://github.com/christopherlam888/st-thomas-meditations) - Strona internetowa poświęcona Rozważaniom św. Tomasza z Akwinu, O.P. na każdy dzień, zaadaptowanym z łaciny przez ojca Mezarda, O.P. oraz ojca E. C. McEniry'ego, O.P.
 - [iBreviary Web Frontend](https://github.com/christopherlam888/ibreviary-frontend) - Nieoficjalny interfejs internetowy dla aplikacji iBreviary.
+- [Cantemos](https://cantemos.ar) - Katolicki śpiewnik w języku hiszpańskim z ponad 9000 pieśni, tekstami i akordami, transpozycją tonacji i trybem prezentacji.
+- [Creemos!](https://creemos.com.ar) - Katolicka aplikacja internetowa w języku hiszpańskim dla młodzieży ze śpiewnikiem zawierającym ponad 9000 pieśni z akordami, codzienną Ewangelią i świętym dnia oraz listami pieśni dla chórów.
 
 ## Powiązane niesamowite listy
 
