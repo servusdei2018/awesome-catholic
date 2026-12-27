@@ -52,6 +52,7 @@ Wyselekcjonowana lista niesamowitych katolickich projektów, bibliotek i oprogra
 - [calrom](https://github.com/calendarium-romanum/calrom) - Kalendarz liturgiczny (forma zwykła).
 - [vul](https://github.com/LukeSmithxyz/vul) - Lacińska Biblia Wulgaty w wierszu poleceń.
 - [agape-deus](https://github.com/ngorden/agape-deus) - Codzienne odczyty katolickie w twoim terminalu.
+- [Rosary CLI](https://github.com/LiamKenneth/rosary-cli) - Różaniec działający w terminalu, napisany w języku C, z codziennym wyborem tajemnic i interaktywnym śledzeniem koralików.
 - [sacra-scriptura](https://github.com/ngorden/sacra-scriptura) - Przeczytaj Biblię w swoim terminalu.
 - [vul-dra](https://github.com/RaynardGerraldo/vul-dra/) - Równoległe tłumaczenie łacińskiej Wulgaty i Biblii Douay Rheims.
 - [christian-fortune](https://github.com/ngorden/christian-fortune) - Klasyczne polecenie "fortune" z chrześcijańskim akcentem.

@@ -52,6 +52,7 @@ Uma lista de ótimos projetos, bibliotecas e softwares católicos.
 - [calrom](https://github.com/calendarium-romanum/calrom) - Calendário Litúrgico (Forma Ordinária).
 - [vul](https://github.com/LukeSmithxyz/vul) - A Bíblia Latina Vulgata na linha de comando.
 - [agape-deus](https://github.com/ngorden/agape-deus) - Leituras diárias no seu terminal.
+- [Rosary CLI](https://github.com/LiamKenneth/rosary-cli) - Rosário para o terminal, escrito em C, com seleção diária dos mistérios e acompanhamento interativo das contas.
 - [sacra-scriptura](https://github.com/ngorden/sacra-scriptura) - Leia a Bíblia em seu terminal.
 - [vul-dra](https://github.com/RaynardGerraldo/vul-dra/) - Tradução da vulgata latina e da Bíblia de Douay Reims.
 - [christian-fortune](https://github.com/ngorden/christian-fortune) - Comando clássico de `fortune`, com um toque cristão.
