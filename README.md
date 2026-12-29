@@ -45,6 +45,7 @@ A curated list of awesome Catholic projects, libraries and software.
 - [Lectionary](https://github.com/Dev1an/Lectionary) - A beautifully designed app to view daily readings in different languages. Can export JSON to create booklets for Nightfever Leuven.
 - [Little Office](https://apps.apple.com/us/app/the-little-office/id6746760526) - The Little Office of the Blessed Virgin Mary for iOS, built with an elegant and easy to use UI. Android coming soon!
 - [gregorio](https://github.com/gregorio-project/gregorio) - Software application for engraving Gregorian Chant scores on a computer.
+- [liturgy-display](https://github.com/willburenheide/liturgy-display) - The Church's day on a photo frame, home dashboard or TV: today's celebration in its liturgical color, Saint of the Day, Gospel, Advent wreath and Holy Day of Obligation reminders.
 
 ## Command Line
 
